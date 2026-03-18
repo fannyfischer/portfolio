@@ -1,3 +1,5 @@
+@import url(reset.css);
+
 /* TYPOGRAPHIE */
 
 
@@ -8,7 +10,7 @@
 
 
 body{
-	background: #f1357a;
+	background: #ffffff;
 	font-family: "Public Sans", sans-serif;;
 }
 
@@ -25,3 +27,36 @@ body{
 
 p{ font-size: var(--size-M);}
 h1{ font-size: var(--size-XXL);}
+
+/* Font Weight */
+:root{
+	--weight-light: 275;
+	--weight-regular: 382;
+	--weight-bold: 599;
+}
+
+h1 { font-weight: var(--weight-light)}
+
+body, p { font-weight: var(--weight-regular);}
+
+b, strong, h6, h5, h4, h3, h3 { font-weight: var(--weight-bold);}
+
+h1 { font-weight: var(--weight-light);}
+
+
+
+/* COULEUR */
+
+:root{
+	--Couleur-Principale: #000000;
+}
+
+h1{ color: var(--Couleur-Principale)}
+
+
+
+/* MISE EN PAGE */
+
+section{ min-height: 100vh;}
+
+.vignettes {max-width: 256px;}

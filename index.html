@@ -4,9 +4,58 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amoureuse de Léa - Graphiste</title>
+    <link rel="stylesheet" href="lightbox/dist/css/lightbox.css">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Fanny Fischer</h1>
+    <header>
+        <h1>Fanny Fischer</h1>
+        <nav>
+            <a href="#">Graphisme</a>
+            <a href="#">Photos</a>
+            <a href="#">Illustrations</a>
+        </nav>
+    </header>
+
+    <section id="graphisme">
+        <h2>Graphisme</h2>
+
+        <a href="images/afficheworkshop-big.jpg" data-lightbox="Graphisme">
+            <img class="vignettes" src="images/afficheworkshop-web.jpg" alt="">
+
+        </a>
+
+        <a href="images/GR441_Fischer_Fanny_affichetulipe-big.jpg" data-lightbox="Graphisme">
+            <img class="vignettes" src="images/GR441_Fischer_Fanny_affichetulipe-web.jpg" alt="">
+
+        </a>
+    </section>
+
+    <section id="Photograpahie">
+        <h2>Photographie</h2>
+    </section>
+
+    <section id="Illustrations">
+        <h2>Illustrations</h2>
+    </section>
+        
+<script src="lightbox/dist/js/lightbox-plus-jquery.js"></script>
+<script>
+    lightbox.option({
+      'resizeDuration': 50,
+      'fadeDuration' : 50,
+      'imageFadeDuration': 0,
+      'showImageNumberLabel' : false,
+      'wrapAround': true
+    })
+</script>
+<style>
+    :root{
+        --lb-image-border-width: 1px;
+        --lb-border-radius: 0;
+    }
+
+</style>
+    
 </body>
 </html>
